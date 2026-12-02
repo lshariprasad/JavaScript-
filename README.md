@@ -71,3 +71,20 @@ Each topic is well explained with examples
 
 ⭐ If you find this project useful, don’t forget to star the repository!
 
+
+## Running the examples
+
+Lessons are grouped into numbered topic folders and individual JavaScript files. The repository root has no package.json or repository-wide npm scripts.
+
+Run a standalone, non-DOM example with Node.js from the file's directory:
+
+    node "path/to/example.js"
+
+Examples that use document, window, events or other browser APIs need a browser context instead. Check the selected file before choosing the runtime; there is no single command that applies to every lesson.
+
+## Contributing and verification
+
+- Keep examples focused on one JavaScript concept.
+- Include the expected runtime (Node.js or browser) when adding an example.
+- Preserve existing lesson directories and file names.
+- Run python3 scripts/check_markdown_links.py before submitting documentation changes.
